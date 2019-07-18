@@ -1,1 +1,1 @@
-Welcome to the SimpleChatProject wiki!
+위키 시작 첫 페이지
